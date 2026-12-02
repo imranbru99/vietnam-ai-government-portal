@@ -1,0 +1,850 @@
+{
+  "name": "Vietnam",
+  "slug": "vietnam",
+  "iso2": "VN",
+  "accent": "#DA251D",
+  "capital": "Hanoi",
+  "officialName": "Socialist Republic of Vietnam",
+  "tagline": "Hanoi government under General Secretary and President Tô Lâm",
+  "population": "≈101 million",
+  "departmentsOnline": 14,
+  "languages": [
+    "Vietnamese"
+  ],
+  "heroVariant": "banner",
+  "valueProps": [
+    "Follows the post-2025 merged ministries under Prime Minister Lê Minh Hưng",
+    "Names Tô Lâm as general secretary and president",
+    "Routes by province or city, district and commune"
+  ],
+  "priorityServices": [
+    "health",
+    "education",
+    "defence",
+    "security",
+    "foreign",
+    "home"
+  ],
+  "nationalFocus": "VNeID, the social-insurance book, and the Ministry of Health and the Ministry of Education and Training.",
+  "geo": {
+    "levels": [
+      "Province or city",
+      "District",
+      "Commune"
+    ],
+    "regions": [
+      {
+        "name": "Hanoi",
+        "districts": [
+          {
+            "name": "Hoan Kiem",
+            "areas": [
+              "Hang Bac"
+            ]
+          },
+          {
+            "name": "Ba Dinh",
+            "areas": [
+              "Dien Bien"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Ho Chi Minh City",
+        "districts": [
+          {
+            "name": "District 1",
+            "areas": [
+              "Ben Nghe"
+            ]
+          },
+          {
+            "name": "Thu Duc",
+            "areas": [
+              "Linh Trung"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Hai Phong",
+        "districts": [
+          {
+            "name": "Hong Bang",
+            "areas": [
+              "Hoang Van Thu"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Da Nang",
+        "districts": [
+          {
+            "name": "Hai Chau",
+            "areas": [
+              "Hai Chau"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Can Tho",
+        "districts": [
+          {
+            "name": "Ninh Kieu",
+            "areas": [
+              "Tan An"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Hue",
+        "districts": [
+          {
+            "name": "Thuan Hoa",
+            "areas": [
+              "Phu Hoi"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Nghe An",
+        "districts": [
+          {
+            "name": "Vinh",
+            "areas": [
+              "Vinh"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Thanh Hoa",
+        "districts": [
+          {
+            "name": "Thanh Hoa City",
+            "areas": [
+              "Dien Bien"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Quang Ninh",
+        "districts": [
+          {
+            "name": "Ha Long",
+            "areas": [
+              "Hong Gai"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Gia Lai",
+        "districts": [
+          {
+            "name": "Pleiku",
+            "areas": [
+              "Pleiku"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "quality": {
+    "unique": true,
+    "featuresComplete": true,
+    "readmeContact": true,
+    "version": 2
+  },
+  "governmentForm": "One-party socialist republic. The Communist Party leads the state. The president is head of state and the prime minister heads the Government.",
+  "executive": "Checked 2 December 2026: Tô Lâm is general secretary of the Communist Party of Vietnam and president. Lê Minh Hưng has been prime minister since 2026. The Government sits in Hanoi.",
+  "repoDescription": "Citizen desk for Vietnam following the Hanoi government under Prime Minister Lê Minh Hưng and President Tô Lâm, including the merged health and education ministries. By Imran Ahmed (imrandev.bd).",
+  "sources": [
+    "https://www.chinhphu.vn/",
+    "https://moh.gov.vn/",
+    "https://moet.gov.vn/"
+  ],
+  "ministries": [
+    {
+      "slug": "health",
+      "name": "Ministry of Health",
+      "icon": "HeartPulse",
+      "description": "The health ministry runs public hospitals, health insurance coordination and preventive medicine.",
+      "services": [
+        {
+          "name": "Health insurance card",
+          "description": "Health insurance card is handled by Ministry of Health for a resident of Vietnam."
+        },
+        {
+          "name": "Hospital referral",
+          "description": "Hospital referral is handled by Ministry of Health for a resident of Vietnam."
+        },
+        {
+          "name": "Preventive-medicine notice",
+          "description": "Preventive-medicine notice is handled by Ministry of Health for a resident of Vietnam."
+        }
+      ],
+      "commonIssues": [
+        "Health insurance card does not show the applicant in Vietnam",
+        "Hospital referral was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Health record"
+      ],
+      "documentTips": [
+        "Start Health insurance card only after the identity document matches the spelling held by Ministry of Health.",
+        "Keep the receipt for Hospital referral; local counters in Vietnam ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Health insurance card",
+          "steps": [
+            {
+              "title": "Confirm Health insurance card",
+              "body": "Check that Ministry of Health is the body that accepts Health insurance card for a resident of Vietnam, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Health insurance card. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Health insurance card and save the reference number. Use it if you later ask about Preventive-medicine notice."
+            }
+          ]
+        }
+      ],
+      "role": "health"
+    },
+    {
+      "slug": "education",
+      "name": "Ministry of Education and Training",
+      "icon": "GraduationCap",
+      "description": "Education and training cover schools, the national high-school examination and universities.",
+      "services": [
+        {
+          "name": "National high-school examination",
+          "description": "National high-school examination is handled by Ministry of Education and Training for a resident of Vietnam."
+        },
+        {
+          "name": "Diploma verification",
+          "description": "Diploma verification is handled by Ministry of Education and Training for a resident of Vietnam."
+        },
+        {
+          "name": "University admission",
+          "description": "University admission is handled by Ministry of Education and Training for a resident of Vietnam."
+        }
+      ],
+      "commonIssues": [
+        "National high-school examination does not show the applicant in Vietnam",
+        "Diploma verification was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Education and Training record"
+      ],
+      "documentTips": [
+        "Start National high-school examination only after the identity document matches the spelling held by Ministry of Education and Training.",
+        "Keep the receipt for Diploma verification; local counters in Vietnam ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File National high-school examination",
+          "steps": [
+            {
+              "title": "Confirm National high-school examination",
+              "body": "Check that Ministry of Education and Training is the body that accepts National high-school examination for a resident of Vietnam, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for National high-school examination. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit National high-school examination and save the reference number. Use it if you later ask about University admission."
+            }
+          ]
+        }
+      ],
+      "role": "education"
+    },
+    {
+      "slug": "defence",
+      "name": "Ministry of National Defence",
+      "icon": "Shield",
+      "description": "National defence directs the people's army. Official guidance names the programme, the office that accepts it, and the document that must match the civil register.",
+      "services": [
+        {
+          "name": "Service record",
+          "description": "Service record is handled by Ministry of National Defence for a resident of Vietnam."
+        },
+        {
+          "name": "Recruitment notice",
+          "description": "Recruitment notice is handled by Ministry of National Defence for a resident of Vietnam."
+        },
+        {
+          "name": "Military identification",
+          "description": "Military identification is handled by Ministry of National Defence for a resident of Vietnam."
+        }
+      ],
+      "commonIssues": [
+        "Service record does not show the applicant in Vietnam",
+        "Recruitment notice was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of National Defence record"
+      ],
+      "documentTips": [
+        "Start Service record only after the identity document matches the spelling held by Ministry of National Defence.",
+        "Keep the receipt for Recruitment notice; local counters in Vietnam ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Service record",
+          "steps": [
+            {
+              "title": "Confirm Service record",
+              "body": "Check that Ministry of National Defence is the body that accepts Service record for a resident of Vietnam, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Service record. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Service record and save the reference number. Use it if you later ask about Military identification."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "security",
+      "name": "Ministry of Public Security",
+      "icon": "Shield",
+      "description": "Public security covers the police, residence registration and VNeID. Official guidance names the programme, the office that accepts it, and the document that must match the civil register.",
+      "services": [
+        {
+          "name": "VNeID",
+          "description": "VNeID is handled by Ministry of Public Security for a resident of Vietnam."
+        },
+        {
+          "name": "Residence registration",
+          "description": "Residence registration is handled by Ministry of Public Security for a resident of Vietnam."
+        },
+        {
+          "name": "Police report",
+          "description": "Police report is handled by Ministry of Public Security for a resident of Vietnam."
+        }
+      ],
+      "commonIssues": [
+        "VNeID does not show the applicant in Vietnam",
+        "Residence registration was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Public Security record"
+      ],
+      "documentTips": [
+        "Start VNeID only after the identity document matches the spelling held by Ministry of Public Security.",
+        "Keep the receipt for Residence registration; local counters in Vietnam ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File VNeID",
+          "steps": [
+            {
+              "title": "Confirm VNeID",
+              "body": "Check that Ministry of Public Security is the body that accepts VNeID for a resident of Vietnam, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for VNeID. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit VNeID and save the reference number. Use it if you later ask about Police report."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "foreign",
+      "name": "Ministry of Foreign Affairs",
+      "icon": "Globe",
+      "description": "Foreign affairs runs missions and consular help. Official guidance names the programme, the office that accepts it, and the document that must match the civil register.",
+      "services": [
+        {
+          "name": "Consular assistance",
+          "description": "Consular assistance is handled by Ministry of Foreign Affairs for a resident of Vietnam."
+        },
+        {
+          "name": "Document legalisation",
+          "description": "Document legalisation is handled by Ministry of Foreign Affairs for a resident of Vietnam."
+        },
+        {
+          "name": "Mission appointment",
+          "description": "Mission appointment is handled by Ministry of Foreign Affairs for a resident of Vietnam."
+        }
+      ],
+      "commonIssues": [
+        "Consular assistance does not show the applicant in Vietnam",
+        "Document legalisation was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Foreign Affairs record"
+      ],
+      "documentTips": [
+        "Start Consular assistance only after the identity document matches the spelling held by Ministry of Foreign Affairs.",
+        "Keep the receipt for Document legalisation; local counters in Vietnam ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Consular assistance",
+          "steps": [
+            {
+              "title": "Confirm Consular assistance",
+              "body": "Check that Ministry of Foreign Affairs is the body that accepts Consular assistance for a resident of Vietnam, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Consular assistance. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Consular assistance and save the reference number. Use it if you later ask about Mission appointment."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "home",
+      "name": "Ministry of Home Affairs",
+      "icon": "Users",
+      "description": "Home affairs covers the civil service, organisation of the state and some social-insurance coordination.",
+      "services": [
+        {
+          "name": "Civil service record",
+          "description": "Civil service record is handled by Ministry of Home Affairs for a resident of Vietnam."
+        },
+        {
+          "name": "Social-insurance book pointer",
+          "description": "Social-insurance book pointer is handled by Ministry of Home Affairs for a resident of Vietnam."
+        },
+        {
+          "name": "Organisation notice",
+          "description": "Organisation notice is handled by Ministry of Home Affairs for a resident of Vietnam."
+        }
+      ],
+      "commonIssues": [
+        "Civil service record does not show the applicant in Vietnam",
+        "Social-insurance book pointer was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Home Affairs record"
+      ],
+      "documentTips": [
+        "Start Civil service record only after the identity document matches the spelling held by Ministry of Home Affairs.",
+        "Keep the receipt for Social-insurance book pointer; local counters in Vietnam ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Civil service record",
+          "steps": [
+            {
+              "title": "Confirm Civil service record",
+              "body": "Check that Ministry of Home Affairs is the body that accepts Civil service record for a resident of Vietnam, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Civil service record. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Civil service record and save the reference number. Use it if you later ask about Organisation notice."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "justice",
+      "name": "Ministry of Justice",
+      "icon": "Scale",
+      "description": "Justice covers civil status, judicial administration and legal aid. Official guidance names the programme, the office that accepts it, and the document that must match the civil register.",
+      "services": [
+        {
+          "name": "Civil status extract",
+          "description": "Civil status extract is handled by Ministry of Justice for a resident of Vietnam."
+        },
+        {
+          "name": "Criminal record",
+          "description": "Criminal record is handled by Ministry of Justice for a resident of Vietnam."
+        },
+        {
+          "name": "Legal aid",
+          "description": "Legal aid is handled by Ministry of Justice for a resident of Vietnam."
+        }
+      ],
+      "commonIssues": [
+        "Civil status extract does not show the applicant in Vietnam",
+        "Criminal record was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Justice record"
+      ],
+      "documentTips": [
+        "Start Civil status extract only after the identity document matches the spelling held by Ministry of Justice.",
+        "Keep the receipt for Criminal record; local counters in Vietnam ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Civil status extract",
+          "steps": [
+            {
+              "title": "Confirm Civil status extract",
+              "body": "Check that Ministry of Justice is the body that accepts Civil status extract for a resident of Vietnam, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Civil status extract. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Civil status extract and save the reference number. Use it if you later ask about Legal aid."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "finance",
+      "name": "Ministry of Finance",
+      "icon": "Banknote",
+      "description": "Finance, which absorbed planning, covers the budget, tax and customs. Official guidance names the programme, the office that accepts it, and the document that must match the civil register.",
+      "services": [
+        {
+          "name": "Tax filing",
+          "description": "Tax filing is handled by Ministry of Finance for a resident of Vietnam."
+        },
+        {
+          "name": "Customs declaration",
+          "description": "Customs declaration is handled by Ministry of Finance for a resident of Vietnam."
+        },
+        {
+          "name": "Treasury payment",
+          "description": "Treasury payment is handled by Ministry of Finance for a resident of Vietnam."
+        }
+      ],
+      "commonIssues": [
+        "Tax filing does not show the applicant in Vietnam",
+        "Customs declaration was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Finance record"
+      ],
+      "documentTips": [
+        "Start Tax filing only after the identity document matches the spelling held by Ministry of Finance.",
+        "Keep the receipt for Customs declaration; local counters in Vietnam ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Tax filing",
+          "steps": [
+            {
+              "title": "Confirm Tax filing",
+              "body": "Check that Ministry of Finance is the body that accepts Tax filing for a resident of Vietnam, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Tax filing. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Tax filing and save the reference number. Use it if you later ask about Treasury payment."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "industry",
+      "name": "Ministry of Industry and Trade",
+      "icon": "Factory",
+      "description": "Industry and trade cover industrial licences and foreign trade. Official guidance names the programme, the office that accepts it, and the document that must match the civil register.",
+      "services": [
+        {
+          "name": "Industrial licence",
+          "description": "Industrial licence is handled by Ministry of Industry and Trade for a resident of Vietnam."
+        },
+        {
+          "name": "Export registration",
+          "description": "Export registration is handled by Ministry of Industry and Trade for a resident of Vietnam."
+        },
+        {
+          "name": "Trade remedy query",
+          "description": "Trade remedy query is handled by Ministry of Industry and Trade for a resident of Vietnam."
+        }
+      ],
+      "commonIssues": [
+        "Industrial licence does not show the applicant in Vietnam",
+        "Export registration was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Industry and Trade record"
+      ],
+      "documentTips": [
+        "Start Industrial licence only after the identity document matches the spelling held by Ministry of Industry and Trade.",
+        "Keep the receipt for Export registration; local counters in Vietnam ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Industrial licence",
+          "steps": [
+            {
+              "title": "Confirm Industrial licence",
+              "body": "Check that Ministry of Industry and Trade is the body that accepts Industrial licence for a resident of Vietnam, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Industrial licence. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Industrial licence and save the reference number. Use it if you later ask about Trade remedy query."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "agriculture",
+      "name": "Ministry of Agriculture and Environment",
+      "icon": "Leaf",
+      "description": "Agriculture and environment were merged, covering farms, fisheries and environmental permits.",
+      "services": [
+        {
+          "name": "Farm support",
+          "description": "Farm support is handled by Ministry of Agriculture and Environment for a resident of Vietnam."
+        },
+        {
+          "name": "Environmental permit",
+          "description": "Environmental permit is handled by Ministry of Agriculture and Environment for a resident of Vietnam."
+        },
+        {
+          "name": "Fishing note",
+          "description": "Fishing note is handled by Ministry of Agriculture and Environment for a resident of Vietnam."
+        }
+      ],
+      "commonIssues": [
+        "Farm support does not show the applicant in Vietnam",
+        "Environmental permit was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Agriculture and Environment record"
+      ],
+      "documentTips": [
+        "Start Farm support only after the identity document matches the spelling held by Ministry of Agriculture and Environment.",
+        "Keep the receipt for Environmental permit; local counters in Vietnam ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Farm support",
+          "steps": [
+            {
+              "title": "Confirm Farm support",
+              "body": "Check that Ministry of Agriculture and Environment is the body that accepts Farm support for a resident of Vietnam, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Farm support. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Farm support and save the reference number. Use it if you later ask about Fishing note."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "construction",
+      "name": "Ministry of Construction",
+      "icon": "Building2",
+      "description": "Construction, which absorbed transport functions in the merger, covers building and major transport works.",
+      "services": [
+        {
+          "name": "Building permit",
+          "description": "Building permit is handled by Ministry of Construction for a resident of Vietnam."
+        },
+        {
+          "name": "Transport project notice",
+          "description": "Transport project notice is handled by Ministry of Construction for a resident of Vietnam."
+        },
+        {
+          "name": "Housing programme",
+          "description": "Housing programme is handled by Ministry of Construction for a resident of Vietnam."
+        }
+      ],
+      "commonIssues": [
+        "Building permit does not show the applicant in Vietnam",
+        "Transport project notice was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Construction record"
+      ],
+      "documentTips": [
+        "Start Building permit only after the identity document matches the spelling held by Ministry of Construction.",
+        "Keep the receipt for Transport project notice; local counters in Vietnam ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Building permit",
+          "steps": [
+            {
+              "title": "Confirm Building permit",
+              "body": "Check that Ministry of Construction is the body that accepts Building permit for a resident of Vietnam, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Building permit. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Building permit and save the reference number. Use it if you later ask about Housing programme."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "culture",
+      "name": "Ministry of Culture, Sports and Tourism",
+      "icon": "Landmark",
+      "description": "Culture, sports and tourism cover heritage, sport and tourism business. Official guidance names the programme, the office that accepts it, and the document that must match the civil register.",
+      "services": [
+        {
+          "name": "Heritage permit",
+          "description": "Heritage permit is handled by Ministry of Culture, Sports and Tourism for a resident of Vietnam."
+        },
+        {
+          "name": "Tourism licence",
+          "description": "Tourism licence is handled by Ministry of Culture, Sports and Tourism for a resident of Vietnam."
+        },
+        {
+          "name": "Sport event file",
+          "description": "Sport event file is handled by Ministry of Culture, Sports and Tourism for a resident of Vietnam."
+        }
+      ],
+      "commonIssues": [
+        "Heritage permit does not show the applicant in Vietnam",
+        "Tourism licence was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Culture, Sports and Tourism record"
+      ],
+      "documentTips": [
+        "Start Heritage permit only after the identity document matches the spelling held by Ministry of Culture, Sports and Tourism.",
+        "Keep the receipt for Tourism licence; local counters in Vietnam ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Heritage permit",
+          "steps": [
+            {
+              "title": "Confirm Heritage permit",
+              "body": "Check that Ministry of Culture, Sports and Tourism is the body that accepts Heritage permit for a resident of Vietnam, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Heritage permit. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Heritage permit and save the reference number. Use it if you later ask about Sport event file."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "science",
+      "name": "Ministry of Science and Technology",
+      "icon": "Radio",
+      "description": "Science and technology, which absorbed information and communications, cover research, telecoms and digital infrastructure.",
+      "services": [
+        {
+          "name": "Research call",
+          "description": "Research call is handled by Ministry of Science and Technology for a resident of Vietnam."
+        },
+        {
+          "name": "Telecoms licence",
+          "description": "Telecoms licence is handled by Ministry of Science and Technology for a resident of Vietnam."
+        },
+        {
+          "name": "Digital signature",
+          "description": "Digital signature is handled by Ministry of Science and Technology for a resident of Vietnam."
+        }
+      ],
+      "commonIssues": [
+        "Research call does not show the applicant in Vietnam",
+        "Telecoms licence was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Science and Technology record"
+      ],
+      "documentTips": [
+        "Start Research call only after the identity document matches the spelling held by Ministry of Science and Technology.",
+        "Keep the receipt for Telecoms licence; local counters in Vietnam ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Research call",
+          "steps": [
+            {
+              "title": "Confirm Research call",
+              "body": "Check that Ministry of Science and Technology is the body that accepts Research call for a resident of Vietnam, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Research call. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Research call and save the reference number. Use it if you later ask about Digital signature."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ethnic",
+      "name": "Ministry of Ethnic and Religious Affairs",
+      "icon": "Users",
+      "description": "Ethnic and religious affairs is the ministry created in the 2025 reorganisation for ethnic policy and religious affairs.",
+      "services": [
+        {
+          "name": "Ethnic policy programme",
+          "description": "Ethnic policy programme is handled by Ministry of Ethnic and Religious Affairs for a resident of Vietnam."
+        },
+        {
+          "name": "Religious affairs file",
+          "description": "Religious affairs file is handled by Ministry of Ethnic and Religious Affairs for a resident of Vietnam."
+        },
+        {
+          "name": "Local language education pointer",
+          "description": "Local language education pointer is handled by Ministry of Ethnic and Religious Affairs for a resident of Vietnam."
+        }
+      ],
+      "commonIssues": [
+        "Ethnic policy programme does not show the applicant in Vietnam",
+        "Religious affairs file was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Ethnic and Religious Affairs record"
+      ],
+      "documentTips": [
+        "Start Ethnic policy programme only after the identity document matches the spelling held by Ministry of Ethnic and Religious Affairs.",
+        "Keep the receipt for Religious affairs file; local counters in Vietnam ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Ethnic policy programme",
+          "steps": [
+            {
+              "title": "Confirm Ethnic policy programme",
+              "body": "Check that Ministry of Ethnic and Religious Affairs is the body that accepts Ethnic policy programme for a resident of Vietnam, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Ethnic policy programme. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Ethnic policy programme and save the reference number. Use it if you later ask about Local language education pointer."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
